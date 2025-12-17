@@ -1,0 +1,9 @@
+{
+  "name": "STUN Framework",
+  "short_name": "STUNFW",
+  "theme_color": "#052b48",
+  "background_color": "#2c363e",
+  "display": "browser",
+  "scope": "/",
+  "start_url": "/"
+}
