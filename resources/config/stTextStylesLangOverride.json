@@ -1,0 +1,14 @@
+{
+  "ja": {
+    "fontFamily": {
+      "arialbd": "Pacifico"
+    },
+    "style": {
+      "Default": {
+        "config": {
+          "lettersPerLine": 25
+        }
+      }
+    }
+  }
+}

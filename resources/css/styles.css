@@ -1,0 +1,12 @@
+/**
+ * Default styles. Here you can add the style needed by your project.
+ */
+ body {
+    margin: 0px;
+    background-color: orange;
+    overflow: hidden;
+  }
+
+  #content {
+    position: absolute; 
+  }

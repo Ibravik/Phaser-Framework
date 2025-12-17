@@ -1,0 +1,66 @@
+{
+  "Default": {
+    "key": "particle",
+    "randomFrame": true,
+    "scale": 1,
+    "config": {
+      "on": false,
+      "collideBottom": true,
+      "collideLeft": true,
+      "collideRight": true,
+      "collideTop": true,
+      "particleBringToTop": true,
+      "radial": true,
+      "frequency": 10,
+      "gravityX": 0,
+      "gravityY": 500,
+      "maxParticles": 500,
+      "timeScale": 1,
+      "blendMode": 0,
+      "accelerationX": {
+        "ease": "Linear",
+        "min": -10,
+        "max": 10
+      },
+      "accelerationY": {
+        "ease": "Linear",
+        "min": -10,
+        "max": 10
+      },
+      "alpha": 1,
+      "angle": {
+        "min": 270,
+        "max": 360,
+        "ease": "Linear"
+      },
+      "bounce": 0,
+      "delay": 0,
+      "lifespan": 10000,
+      "maxVelocityX": {
+        "ease": "Linear",
+        "min": -50,
+        "max": 50
+      },
+      "maxVelocityY": {
+        "ease": "Linear",
+        "min": 200,
+        "max": 500
+      },
+      "moveToX": 0,
+      "moveToY": 0,
+      "quantity": 1,
+      "rotate": 0,
+      "scale": 1,
+      "speed": {
+        "ease": "Linear",
+        "min": 200,
+        "max": 350
+      },
+      "x": 0,
+      "y": 0,
+      "tint": [
+        16777215
+      ]
+    }
+  }
+}

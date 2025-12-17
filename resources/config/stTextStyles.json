@@ -1,0 +1,22 @@
+{
+    "Default": {
+        "config": {
+            "fontFamily": "arialbd",
+            "fontSize": "50px",
+            "resolution": 1,
+            "alignH": "center",
+            "alignV": "center",
+            "paragraphSpacing": 0,
+            "lineSpacing": 0,
+            "lettersPerLine": -1,
+            "custom": false
+        },
+        "text_00": {
+            "text": {
+                "offsetX": 0,
+                "offsetY": 0,
+                "color": "#fff"
+            }
+        }
+    }
+}

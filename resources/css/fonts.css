@@ -1,0 +1,11 @@
+/**
+ * Default font.
+ */
+@font-face 
+{
+    font-family: 'arialbd';
+    src: url('../fonts/arialbd.ttf') format('truetype');
+    font-stretch: normal;
+    font-style: normal;
+    font-weight: 400;
+}
